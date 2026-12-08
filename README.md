@@ -10,6 +10,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,c,cs,androidstudio,arduino,bash,bootstrap,cpp,css,discord,debian,dotnet,electron,figma,gitlab,html,idea,java,kotlin,latex,linux,matlab,maven,mint,mysql,obsidian,py,regex,spring,sqlite,scala,ts,vscode" />
+    <img src="https://skillicons.dev/icons?i=git,docker,c,cs,androidstudio,arduino,bash,bootstrap,cpp,css,discord,debian,dotnet,electron,figma,gitlab,html,idea,java,kotlin,latex,linux,matlab,maven,mint,mysql,obsidian,py,php,regex,spring,sqlite,scala,ts,vscode" />
   </a>
 </p>
